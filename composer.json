@@ -29,7 +29,7 @@
 		"ext-intl": "*",
 		"composer/installers": "^2.0",
 		"hypejunction/menus_dropdown": "~7.0",
-		"elgg/elgg": "~7.0.0"
+		"elgg/elgg": "^7.0"
 	},
 	"autoload": {
 		"psr-4": {
